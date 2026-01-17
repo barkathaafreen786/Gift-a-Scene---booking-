@@ -30,9 +30,41 @@ export default function App() {
                 if (response.ok) {
                     const data = await response.json();
                     setScenes(data);
+                } else {
+                    throw new Error("Server error");
                 }
             } catch (error) {
-                console.error("Failed to fetch scenes:", error);
+                console.error("Failed to fetch scenes (Backend might be down). Using fallback data.");
+                // Fallback data so the landing page works Standalone
+                setScenes([
+                    {
+                        title: "Ceramic Pottery Workshop",
+                        description: "Experience the calming art of pottery. As Dr. Swati Anand says, 'The whole experience was seamless and fun.'",
+                        price: 0,
+                        isFree: true,
+                        image: "https://images.unsplash.com/photo-1565193566173-0aa8d8d77916?q=80&w=800&auto=format&fit=crop",
+                        location: "Chennai Art Studio",
+                        duration: "2 Hours"
+                    },
+                    {
+                        title: "Lazer Tag Arena",
+                        description: "Abandon the boring movie nights! Team up for an adrenaline-pumping Lazer Tag battle.",
+                        price: 550,
+                        isFree: false,
+                        image: "https://images.unsplash.com/photo-1510279728448-4cb506bb07e1?q=80&w=800&auto=format&fit=crop",
+                        location: "Funcity, Chennai",
+                        duration: "1 Hour"
+                    },
+                    {
+                        title: "Coastal Water Sports",
+                        description: "Ride the waves with Jet Skis and Kayaking. A thrilling outdoor experience for groups.",
+                        price: 1200,
+                        isFree: false,
+                        image: "https://images.unsplash.com/photo-1544551763-8dd4013c063f?q=80&w=800&auto=format&fit=crop",
+                        location: "ECR Beach",
+                        duration: "3 Hours"
+                    }
+                ]);
             }
         };
 
@@ -78,7 +110,7 @@ export default function App() {
                     </h1>
 
                     <p className="text-gray-400 mt-8 max-w-xl mx-auto text-lg leading-relaxed">
-                        The ultimate way to share <b>Scene's</b> exclusive experiences. Send a free booking invite or a premium adventure today.
+                        <b>Scene</b> is a one stop ticketing platform to book anything and everything experiential in a city.
                     </p>
 
                     <div className="mt-10 flex flex-col md:flex-row gap-4 justify-center">
