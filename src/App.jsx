@@ -1,3 +1,4 @@
+import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Gift, Star, Sparkles, Quote, Mail } from "lucide-react";
 
@@ -17,6 +18,27 @@ const staggerContainer = {
 };
 
 export default function App() {
+    const [scenes, setScenes] = useState([]);
+
+    useEffect(() => {
+        const fetchScenes = async () => {
+            try {
+                // Try to seed first (just for demo purposes to ensure data exists)
+                await fetch('http://localhost:5000/api/seed').catch(() => { });
+
+                const response = await fetch('http://localhost:5000/api/scenes');
+                if (response.ok) {
+                    const data = await response.json();
+                    setScenes(data);
+                }
+            } catch (error) {
+                console.error("Failed to fetch scenes:", error);
+            }
+        };
+
+        fetchScenes();
+    }, []);
+
     return (
         <div className="bg-neutral-950 text-white min-h-screen selection:bg-pink-500 selection:text-white">
 
@@ -116,41 +138,59 @@ export default function App() {
                 <div className="max-w-6xl mx-auto">
                     <div className="flex justify-between items-end mb-12">
                         <div>
-                            <h2 className="text-3xl md:text-4xl font-bold">Trending Now</h2>
-                            <p className="text-gray-400 mt-2">The most gifted experiences this week.</p>
+                            <h2 className="text-3xl md:text-4xl font-bold">Trending Scenes</h2>
+                            <p className="text-gray-400 mt-2">Book a free intro session or a premium experience.</p>
                         </div>
                         <button className="hidden md:block text-pink-500 font-medium hover:text-pink-400 transition">View all →</button>
                     </div>
 
                     <div className="grid md:grid-cols-3 gap-8">
-                        {[
-                            { title: "Sunset Pottery", price: "$45", color: "from-orange-500/20 to-pink-500/20" },
-                            { title: "Jazz & Dining", price: "$120", color: "from-purple-500/20 to-blue-500/20" },
-                            { title: "City Helicopter Ride", price: "$299", color: "from-blue-500/20 to-teal-500/20" },
-                        ].map((item, i) => (
-                            <motion.div
-                                key={i}
-                                initial={{ opacity: 0, scale: 0.95 }}
-                                whileInView={{ opacity: 1, scale: 1 }}
-                                viewport={{ once: true }}
-                                transition={{ delay: i * 0.1 }}
-                                className="group relative overflow-hidden rounded-3xl aspect-[4/5] bg-neutral-900 border border-white/5"
-                            >
-                                <div className={`absolute inset-0 bg-gradient-to-br ${item.color} opacity-50 group-hover:opacity-70 transition duration-500`} />
-                                <div className="absolute inset-0 flex flex-col justify-end p-8">
-                                    <div className="transform translate-y-4 group-hover:translate-y-0 transition duration-300">
-                                        <span className="bg-white/10 backdrop-blur-md text-xs font-semibold px-3 py-1 rounded-full text-white/90">
-                                            Bestseller
-                                        </span>
-                                        <h3 className="text-2xl font-bold mt-3 mb-1">{item.title}</h3>
-                                        <p className="text-white/70">{item.price} / person</p>
-                                        <button className="mt-4 w-full bg-white text-black py-3 rounded-xl font-semibold opacity-0 group-hover:opacity-100 transition duration-300 transform translate-y-4 group-hover:translate-y-0">
-                                            Book Now
-                                        </button>
+                        {scenes.length === 0 ? (
+                            <div className="col-span-3 text-center text-gray-500 py-12">
+                                <p>Loading scenes or server not running...</p>
+                                <p className="text-xs mt-2">Make sure to run `cd server && npm install && npm start`</p>
+                            </div>
+                        ) : (
+                            scenes.map((item, i) => (
+                                <motion.div
+                                    key={i}
+                                    initial={{ opacity: 0, scale: 0.95 }}
+                                    whileInView={{ opacity: 1, scale: 1 }}
+                                    viewport={{ once: true }}
+                                    transition={{ delay: i * 0.1 }}
+                                    className="group relative overflow-hidden rounded-3xl aspect-[4/5] bg-neutral-900 border border-white/5"
+                                >
+                                    <img
+                                        src={item.image}
+                                        alt={item.title}
+                                        className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-40 transition duration-500"
+                                    />
+                                    <div className={`absolute inset-0 bg-gradient-to-br ${item.isFree ? 'from-green-500/20 to-teal-500/20' : 'from-purple-500/20 to-pink-500/20'} opacity-50 group-hover:opacity-70 transition duration-500`} />
+
+                                    <div className="absolute inset-0 flex flex-col justify-end p-8">
+                                        <div className="transform translate-y-4 group-hover:translate-y-0 transition duration-300">
+                                            {item.isFree ? (
+                                                <span className="bg-green-500 text-black text-xs font-bold px-3 py-1 rounded-full">
+                                                    FREE GIFT 🎁
+                                                </span>
+                                            ) : (
+                                                <span className="bg-white/10 backdrop-blur-md text-xs font-semibold px-3 py-1 rounded-full text-white/90">
+                                                    Premium
+                                                </span>
+                                            )}
+
+                                            <h3 className="text-2xl font-bold mt-3 mb-1">{item.title}</h3>
+                                            <p className="text-white/70">
+                                                {item.isFree ? "Free for first-timers" : `$${item.price} / person`}
+                                            </p>
+                                            <button className={`mt-4 w-full ${item.isFree ? 'bg-green-500 hover:bg-green-600' : 'bg-white hover:bg-gray-200'} text-black py-3 rounded-xl font-semibold opacity-0 group-hover:opacity-100 transition duration-300 transform translate-y-4 group-hover:translate-y-0`}>
+                                                {item.isFree ? "Claim Free Scene" : "Book Now"}
+                                            </button>
+                                        </div>
                                     </div>
-                                </div>
-                            </motion.div>
-                        ))}
+                                </motion.div>
+                            ))
+                        )}
                     </div>
                 </div>
             </section>
