@@ -2,13 +2,13 @@
 
 > **Give Memories, Not Just Things.**
 >
-> A modern, premium platform reimagining the art of gifting through curated local experiences.
+> A modern, premium platform for gifting **Scene Bookings**—curated immersive experiences users can book for their loved ones.
 
 ![Project Banner](https://images.unsplash.com/photo-1549451371-64aa98a6f660?q=80&w=1200&auto=format&fit=crop)
 
 About The Project
 
-**Gift a Scene** is a conceptual web application built to solve the "clutter" problem of traditional gifting. Instead of physical objects, users can book and gift memorable experiences—from pottery classes to helicopter rides.
+**Gift a Scene** is a conceptual web application built to solve the "clutter" problem of traditional gifting. Instead of physical objects, users can **gift a booking for a "Scene"**—a memorable, curated event or activity, such as a sunset pottery session, a jazz night, or a scenic helicopter ride.
 
 The project demonstrates a **"Startup-Grade"** UI/UX, featuring:
 - **Glassmorphism & Dark Mode Aesthetic**: Sleek, modern visual design using Tailwind CSS.
