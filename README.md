@@ -1,4 +1,4 @@
-# ✨ Gift a Scene
+ Gift a Scene
 
 > **Give Memories, Not Just Things.**
 >
@@ -6,7 +6,7 @@
 
 ![Project Banner](https://images.unsplash.com/photo-1549451371-64aa98a6f660?q=80&w=1200&auto=format&fit=crop)
 
-## 📖 About The Project
+About The Project
 
 **Gift a Scene** is a conceptual web application built to solve the "clutter" problem of traditional gifting. Instead of physical objects, users can book and gift memorable experiences—from pottery classes to helicopter rides.
 
@@ -15,8 +15,7 @@ The project demonstrates a **"Startup-Grade"** UI/UX, featuring:
 - **Smooth Animations**: Powered by `framer-motion` for engaging entrances and interactions.
 - **Micro-Interactions**: Hover effects, smooth scrolling, and dynamic cards.
 - **Responsive Design**: Fully optimized for mobile, tablet, and desktop viewing.
-
-## 🚀 Features
+ Features
 
 - **Dynamic Hero Section**: Captivating landing experience with gradient typography and entrance animations.
 - **Curated Experience Cards**: Interactive cards showcasing trending experiences with booking CTAs.
@@ -32,7 +31,7 @@ The project demonstrates a **"Startup-Grade"** UI/UX, featuring:
 - **Icons**: [Lucide React](https://lucide.dev/)
 - **Language**: JavaScript (ES6+)
 
-## 📦 Installation & Setup
+ Installation & Setup
 
 Follow these steps to run the project locally:
 
@@ -57,7 +56,7 @@ Follow these steps to run the project locally:
     npm run build
     ```
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 gift-a-scene/
@@ -80,7 +79,7 @@ gift-a-scene/
 - [ ] **Dynamic Backend**: Database connection (Supabase/Firebase) to fetch experiences dynamically.
 - [ ] **Interactive Maps**: View experiences near you.
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
@@ -90,7 +89,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 4. Push to the Branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
+##  License
 
 Distributed under the MIT License. See `LICENSE` for more information.
 
