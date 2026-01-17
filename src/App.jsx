@@ -197,11 +197,19 @@ export default function App() {
 
             {/* Testimonials */}
             <section className="py-24 px-6 md:px-12 bg-neutral-950">
-                <h2 className="text-center text-3xl font-bold mb-16">Loved by Gifters</h2>
+                <h2 className="text-center text-3xl font-bold mb-16">What People Say</h2>
                 <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
                     {[
-                        { text: "I was struggling to find a gift for my sister. The pottery class was a huge hit!", user: "Sarah J." },
-                        { text: "Seamless booking and the presentation was beautiful. Highly recommend.", user: "Mark T." }
+                        {
+                            text: "Every team outing was the same, movies or dinner. Scene made it so easy to book Lazer Tag and Water sports. It was absolute fun.",
+                            user: "Team Amazon Chennai",
+                            role: "Corporate Outing"
+                        },
+                        {
+                            text: "Always wanted to try my hands at pottery. When I came across 'Scene', it made the first step easy. The whole experience was seamless and fun.",
+                            user: "Dr. Swati Anand",
+                            role: "Pottery Enthusiast"
+                        }
                     ].map((t, i) => (
                         <motion.div
                             key={i}
@@ -215,7 +223,10 @@ export default function App() {
                                 {[...Array(5)].map((_, i) => <Star key={i} size={16} fill="currentColor" />)}
                             </div>
                             <p className="text-lg text-gray-300 mb-6 relative z-10">"{t.text}"</p>
-                            <p className="font-semibold text-pink-500">{t.user}</p>
+                            <div>
+                                <p className="font-semibold text-pink-500">{t.user}</p>
+                                <p className="text-xs text-gray-500 uppercase tracking-wider">{t.role}</p>
+                            </div>
                         </motion.div>
                     ))}
                 </div>

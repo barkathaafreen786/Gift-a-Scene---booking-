@@ -7,11 +7,10 @@
 ![Project Banner](https://images.unsplash.com/photo-1549451371-64aa98a6f660?q=80&w=1200&auto=format&fit=crop)
 
 ## 📖 About The Project
-
-This project is a dedicated landing page for the **"Gift a Scene Booking Experience"** initiative by **Scene**.
+This project is a dedicated landing page for the **"Gift a Scene Booking Experience"** initiative by **Scene** (inspired by [SceneBooking.com](https://scenebooking.com/chennai/)).
 
 It serves as a premium digital storefront where users can:
-- Explore unique "Scenes" (experiences) available for booking.
+- Explore unique "Scenes" (experiences) in **Chennai** and other cities.
 - Gift these experiences to friends and family.
 - Send free booking invites as a special gesture.
 

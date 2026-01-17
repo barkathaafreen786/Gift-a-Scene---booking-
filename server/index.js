@@ -41,34 +41,34 @@ app.get('/api/seed', async (req, res) => {
 
         const initialScenes = [
             {
-                title: "Sunset Pottery Workshop",
-                description: "Experience the calming art of pottery as you shape clay into beautiful forms during the golden hour. Includes all materials and a free firing session.",
+                title: "Ceramic Pottery Workshop",
+                description: "Experience the calming art of pottery. As Dr. Swati Anand says, 'The whole experience from booking to the actual session was so seamless and fun.' Perfect for beginners.",
                 price: 0,
                 isFree: true,
                 image: "https://images.unsplash.com/photo-1565193566173-0aa8d8d77916?q=80&w=800&auto=format&fit=crop",
-                location: "Downtown Art Studio",
+                location: "Chennai Art Studio",
                 duration: "2 Hours",
                 rating: 4.9
             },
             {
-                title: "Jazz & Dining Night",
-                description: "A premium evening of smooth jazz and gourmet dining. Perfect for couples or intimate gatherings.",
-                price: 120,
+                title: "Lazer Tag Arena",
+                description: "Abandon the boring movie nights! Team up for an adrenaline-pumping Lazer Tag battle. Recommended by Team Amazon Chennai.",
+                price: 550,
                 isFree: false,
-                image: "https://images.unsplash.com/photo-1514525253440-b393452e8d03?q=80&w=800&auto=format&fit=crop",
-                location: "The Blue Note Club",
-                duration: "3 Hours",
+                image: "https://images.unsplash.com/photo-1510279728448-4cb506bb07e1?q=80&w=800&auto=format&fit=crop",
+                location: "Funcity, Chennai",
+                duration: "1 Hour",
                 rating: 4.8
             },
             {
-                title: "City Helicopter Tour",
-                description: "See the skyline like never before. 30-minute private helicopter ride over the city's most iconic landmarks.",
-                price: 299,
+                title: "Coastal Water Sports",
+                description: "Ride the waves with Jet Skis and Kayaking. A thrilling outdoor experience for groups and adventure seekers.",
+                price: 1200,
                 isFree: false,
-                image: "https://images.unsplash.com/photo-1540962351504-03099e0a754b?q=80&w=800&auto=format&fit=crop",
-                location: "City Heliport",
-                duration: "30 Mins",
-                rating: 5.0
+                image: "https://images.unsplash.com/photo-1544551763-8dd4013c063f?q=80&w=800&auto=format&fit=crop",
+                location: "ECR Beach",
+                duration: "3 Hours",
+                rating: 4.7
             }
         ];
 
