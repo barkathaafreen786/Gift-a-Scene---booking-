@@ -26,7 +26,7 @@ export default function App() {
                     <div className="w-8 h-8 bg-pink-600 rounded-lg flex items-center justify-center">
                         <Gift className="w-5 h-5 text-white" />
                     </div>
-                    <h1 className="text-xl font-bold tracking-tight">Gift a Scene</h1>
+                    <h1 className="text-xl font-bold tracking-tight">Scene</h1>
                 </div>
                 <div className="hidden md:flex gap-8 text-sm font-medium text-gray-300">
                     <a href="#" className="hover:text-white transition">Experiences</a>
@@ -34,7 +34,7 @@ export default function App() {
                     <a href="#" className="hover:text-white transition">Reviews</a>
                 </div>
                 <button className="bg-white text-black px-6 py-2.5 rounded-full font-medium hover:bg-gray-200 transition">
-                    Get Started
+                    Gift a Free Scene
                 </button>
             </nav>
 
@@ -46,17 +46,17 @@ export default function App() {
                     variants={fadeIn}
                 >
                     <div className="inline-block mb-6 px-4 py-1.5 rounded-full border border-pink-500/30 bg-pink-500/10 text-pink-400 text-sm font-medium">
-                        ✨ Meaningful gifting reimagined
+                        ✨ Powered by Scene
                     </div>
                     <h1 className="text-5xl md:text-7xl font-bold tracking-tighter max-w-4xl mx-auto leading-[1.1]">
-                        Give Memories, <br />
+                        Gift a <br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-purple-600">
-                            Not Just Things.
+                            Scene Booking.
                         </span>
                     </h1>
 
                     <p className="text-gray-400 mt-8 max-w-xl mx-auto text-lg leading-relaxed">
-                        Stop giving clutter. Start gifting experiences that turn into lifelong memories. Book curated moments in seconds.
+                        The ultimate way to share <b>Scene's</b> exclusive experiences. Send a free booking invite or a premium adventure today.
                     </p>
 
                     <div className="mt-10 flex flex-col md:flex-row gap-4 justify-center">
