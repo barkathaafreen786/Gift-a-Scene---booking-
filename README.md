@@ -1,18 +1,21 @@
-# ✨ Gift a Scene Booking
+# ✨ Gift a Scene Booking Experience
 
 > **Powered by Scene**
 >
-> The official gifting platform for **Scene**, allowing users to send **Free Gift Scene Bookings** and curated immersive experiences to friends and family.
+> The official landing page for **Gift a Scene Booking Experience**—allowing users to discover and book curated immersive events.
 
 ![Project Banner](https://images.unsplash.com/photo-1549451371-64aa98a6f660?q=80&w=1200&auto=format&fit=crop)
 
 ## 📖 About The Project
 
-This project is a dedicated landing page for **Scene**, a premier booking company. The application focuses on a specific feature: **"Gift a Scene Booking"**.
+This project is a dedicated landing page for the **"Gift a Scene Booking Experience"** initiative by **Scene**.
 
-It allows users to send a **free booking** invite or a paid experience to their loved ones, solving the problem of "what to give" by offering memorable moments instead of material things.
+It serves as a premium digital storefront where users can:
+- Explore unique "Scenes" (experiences) available for booking.
+- Gift these experiences to friends and family.
+- Send free booking invites as a special gesture.
 
-The UI is designed to be **"Startup-Grade"**—clean, immersive, and premium, reflecting the high-quality experiences that **Scene** curates.
+The design focuses on **elegance, clarity, and excitement**, ensuring the gifting process feels as special as the experience itself.
 
 ## 🚀 Features
 

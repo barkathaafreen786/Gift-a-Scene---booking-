@@ -48,10 +48,10 @@ export default function App() {
                     <div className="inline-block mb-6 px-4 py-1.5 rounded-full border border-pink-500/30 bg-pink-500/10 text-pink-400 text-sm font-medium">
                         ✨ Powered by Scene
                     </div>
-                    <h1 className="text-5xl md:text-7xl font-bold tracking-tighter max-w-4xl mx-auto leading-[1.1]">
+                    <h1 className="text-5xl md:text-7xl font-bold tracking-tighter max-w-5xl mx-auto leading-[1.1]">
                         Gift a <br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-purple-600">
-                            Scene Booking.
+                            Scene Booking Experience.
                         </span>
                     </h1>
 
