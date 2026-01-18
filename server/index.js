@@ -69,6 +69,16 @@ app.get('/api/seed', async (req, res) => {
                 location: "ECR Beach",
                 duration: "3 Hours",
                 rating: 4.7
+            },
+            {
+                title: "VR Gaming Experience",
+                description: "Step into the future with our state-of-the-art Virtual Reality gaming zones. A visual spectacle for tech enthusiasts and gamers.",
+                price: 800,
+                isFree: false,
+                image: "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?q=80&w=800&auto=format&fit=crop",
+                location: "VR Mall, Chennai",
+                duration: "1.5 Hours",
+                rating: 4.6
             }
         ];
 
